@@ -81,6 +81,25 @@
         padding: 6px;
         font-size: 12px;
       }
+      @keyframes levelUp {
+        0% { transform: translate(-50%, -50%) scale(0.5); opacity: 0; }
+        50% { transform: translate(-50%, -50%) scale(1.2); opacity: 1; }
+        100% { transform: translate(-50%, -50%) scale(1); opacity: 0; }
+      }
+      @keyframes slideIn {
+        0% { transform: translateX(100%); opacity: 0; }
+        100% { transform: translateX(0); opacity: 1; }
+      }
+      @keyframes slideOut {
+        0% { transform: translateX(0); opacity: 1; }
+        100% { transform: translateX(100%); opacity: 0; }
+      }
+      @keyframes fadeInOut {
+        0% { opacity: 0; transform: translate(-50%, -50%) scale(0.8); }
+        20% { opacity: 1; transform: translate(-50%, -50%) scale(1.1); }
+        80% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+        100% { opacity: 0; transform: translate(-50%, -50%) scale(0.8); }
+      }
     </style>
 </head>
 <body>
@@ -88,6 +107,8 @@
     <div id="info">Điều khiển: W A S D — Nhấn chuột để khóa chuột</div>
     <div>Mục tiêu: Chạm vào vật thể màu đỏ để học từ. Nhấn E để phát lại phát âm.</div>
     <div style="margin-top:6px;">Từ thu thập: <span id="collected">0</span>/<span id="total">0</span></div>
+    <div style="margin-top:4px;">Điểm: <span id="score">0</span> | Level: <span id="level">1</span></div>
+    <div style="margin-top:2px; font-size: 12px;">Kinh nghiệm: <span id="experience">0/30</span></div>
   </div>
 
   <div id="wordBox"></div>
@@ -98,7 +119,13 @@
       <p>Học từ vựng bằng cách điều khiển nhân vật tới chạm vật thể.</p>
       <div>
         <button id="startBtn">Bắt đầu</button>
+        <button id="soundBtn">🔊</button>
         <button id="debugBtn">Bật/Tắt Hiện Box (Debug)</button>
+      </div>
+      <div style="margin-top: 10px;">
+        <button id="saveBtn">💾 Lưu</button>
+        <button id="loadBtn">📁 Tải</button>
+        <button id="clearBtn">🗑️ Xóa Lưu</button>
       </div>
     </div>
   </div>
