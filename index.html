@@ -104,28 +104,42 @@
 </head>
 <body>
   <div id="hud">
-    <div id="info">Điều khiển: W A S D — Nhấn chuột để khóa chuột</div>
-    <div>Mục tiêu: Chạm vào vật thể màu đỏ để học từ. Nhấn E để phát lại phát âm.</div>
-    <div style="margin-top:6px;">Từ thu thập: <span id="collected">0</span>/<span id="total">0</span></div>
-    <div style="margin-top:4px;">Điểm: <span id="score">0</span> | Level: <span id="level">1</span></div>
-    <div style="margin-top:2px; font-size: 12px;">Kinh nghiệm: <span id="experience">0/30</span></div>
+    <div id="info">🎮 Điều khiển: W/A/S/D di chuyển, A/D quay, Space nhảy, Chuột xoay camera, Q/E zoom, R reset camera</div>
+    <div>🎯 Mục tiêu: Chạm vào vật thể màu để học từ vựng. Nhấn E để phát âm.</div>
+    <div style="margin-top:6px;">📚 Từ thu thập: <span id="collected">0</span>/<span id="total">0</span></div>
+    <div style="margin-top:4px;">⭐ Điểm: <span id="score">0</span> | 🏆 Level: <span id="level">1</span></div>
+    <div style="margin-top:2px; font-size: 12px;">💫 Kinh nghiệm: <span id="experience">0/30</span></div>
   </div>
 
   <div id="wordBox"></div>
 
   <div id="startScreen">
     <div class="box">
-      <h1>Language Quest</h1>
-      <p>Học từ vựng bằng cách điều khiển nhân vật tới chạm vật thể.</p>
+      <h1>🎮 Language Quest 3D</h1>
+      <p>Học từ vựng trong thế giới 3D! Điều khiển nhân vật để khám phá và thu thập từ vựng.</p>
+      
+      <div style="margin: 15px 0; padding: 10px; background: rgba(255,255,255,0.1); border-radius: 8px;">
+        <h3 style="margin: 0 0 10px 0; font-size: 16px;">🎯 Cách chơi:</h3>
+        <div style="font-size: 14px; line-height: 1.4;">
+          • <strong>W/A/S/D:</strong> Di chuyển nhân vật<br>
+          • <strong>A/D:</strong> Quay trái/phải<br>
+          • <strong>Space:</strong> Nhảy<br>
+          • <strong>Chuột:</strong> Xoay camera<br>
+          • <strong>Q/E:</strong> Zoom in/out camera<br>
+          • <strong>R:</strong> Reset camera<br>
+          • <strong>E:</strong> Phát âm từ vựng
+        </div>
+      </div>
+      
       <div>
-        <button id="startBtn">Bắt đầu</button>
+        <button id="startBtn">🚀 Bắt đầu</button>
         <button id="soundBtn">🔊</button>
-        <button id="debugBtn">Bật/Tắt Hiện Box (Debug)</button>
+        <button id="debugBtn">🔧 Debug</button>
       </div>
       <div style="margin-top: 10px;">
         <button id="saveBtn">💾 Lưu</button>
         <button id="loadBtn">📁 Tải</button>
-        <button id="clearBtn">🗑️ Xóa Lưu</button>
+        <button id="clearBtn">🗑️ Xóa</button>
       </div>
     </div>
   </div>
